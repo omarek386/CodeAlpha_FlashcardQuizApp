@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Branded Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=220&section=header&text=CodeAlpha%20Flashcard%20Quiz%20App&fontSize=36&fontColor=F0F6FC&fontAlignY=38&desc=Cross-Platform%20Flutter%20Study%20and%20Deck%20Management%20App&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="CodeAlpha Flashcard Quiz App Banner" />
+<img src="assets/banner.svg" width="100%" alt="CodeAlpha Flashcard Quiz App Banner" />
 
 <br />
 
@@ -267,5 +267,5 @@ CodeAlpha_FlashcardQuizApp/
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="assets/footer.svg" width="100%" alt="Footer Wave" />
 </div>
